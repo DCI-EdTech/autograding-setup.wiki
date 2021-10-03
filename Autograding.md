@@ -1,0 +1,4 @@
+## Guides
+1. [Using autograding exercises(for teachers)](https://github.com/DCI-EdTech/autograding-setup/wiki/How-to-use-an-autograding-exercise-(for-teachers))
+2. [Working in an autigrading exercise(for students)](https://github.com/DCI-EdTech/autograding-setup/wiki/How-to-work-on-an-autograding-exercise-(for-students))
+3. [Adding autograding to an exercise](https://github.com/DCI-EdTech/autograding-setup/wiki/Adding-autograding-to-an-exercise)

@@ -14,3 +14,14 @@ When you commit, your coding style will be automatically checked and you will re
 
 ### Solution evaluation (push)
 After pushing to GitHub, your solution will be checked there automatically. After about one minute, on the GitHub page of your repo you will see how many points the auto check assigned you for your solution.
+
+### Debugging
+When you don't receive all available points, there are two ways to find out, what part of your solution didn't satisfy the automatic check:
+- **run the tests locally**
+  - Run `npm test` and check the output in the terminal
+- **check the output on your GitHub repo**
+  - Go to the GitHub page of your repo
+  - Go to 'Actions'
+  - Click on the name of your last commit
+  - Click on 'Autograding'
+  - Expand the item 'Run education/autograding', it contains all logs from the automatic check.

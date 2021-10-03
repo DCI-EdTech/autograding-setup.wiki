@@ -11,6 +11,8 @@ Assigning an exercise with autograding to students requires no additinal steps n
 
 ### 3. Create GitHub Classroom exercise
 - In the [GitHub Classroom](https://classroom.github.com/) of your class create a new assignment
+![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.JPG)
+- Title, Assignment type, repo visibility
 
 ### 4. Instruct students
 - Students need to run 'npm install' after cloning in order for autograding to work
@@ -19,10 +21,16 @@ Assigning an exercise with autograding to students requires no additinal steps n
 Overview of autograding results on the dashboard of the exercise
 
 
+## Viewing test results
+
+
 ## What is checked?
 ### Linting
-When students commit, their code will be linted. When linting doesn't pass the commit will be canceled.
+When students commit, their code will be linted. When linting doesn't pass, the commit will be canceled.
 
 ### Tests
-- After pushing automated tests included in the exercise repo will run on the GitHub CI
-- For each passed test file points are given to the student. Points are visible on the dashboard of the exercise on GitHub classroom as well as in the README of the students exercise repo.
+- After pushing, automated tests included in the exercise repo will run on the GitHub CI
+- For each passed test file, points are given to the student.
+- Points are visible
+  - on the dashboard of the exercise on GitHub classroom
+  - in the README of the students exercise repo

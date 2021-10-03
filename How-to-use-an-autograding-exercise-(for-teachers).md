@@ -1,0 +1,28 @@
+Assigning an exercise with autograding to students requires no additinal steps nor a different setup.
+
+### 1. Use Template
+- Use a template from the [DCI exercises collection](https://github.com/DigitalCareerInstitute/web-dev-v3-curriculum)
+![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.JPG)
+- create a repo in the class organization
+![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.JPG)
+
+### 2. Make the new repo a template
+![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.JPG)
+
+### 3. Create GitHub Classroom exercise
+- In the [GitHub Classroom](https://classroom.github.com/) of your class create a new assignment
+
+### 4. Instruct students
+- Students need to run 'npm install' after cloning in order for autograding to work
+
+## Tracking students progress
+Overview of autograding results on the dashboard of the exercise
+
+
+## What is checked?
+### Linting
+When students commit, their code will be linted. When linting doesn't pass the commit will be canceled.
+
+### Tests
+- After pushing automated tests included in the exercise repo will run on the GitHub CI
+- For each passed test file points are given to the student. Points are visible on the dashboard of the exercise on GitHub classroom as well as in the README of the students exercise repo.

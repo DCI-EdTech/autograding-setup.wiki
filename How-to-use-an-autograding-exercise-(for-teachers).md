@@ -35,7 +35,10 @@ Overview of autograding results on the dashboard of the exercise
 
 ## What is checked?
 ### Linting
-When students commit, their code will be linted. When linting doesn't pass, the commit will be canceled.
+- When students commit, their code will be linted. When linting doesn't pass, the commit will be canceled.
+- The linting strictness is set in the package.json of an exercise, by the `--lintingStringency` option in the `preinstall` script
+- The settings for each linting level can be found [here](https://github.com/DCI-EdTech/autograding-setup/blob/main/settings/linting-levels.js)
+- Feel free to adjust the linting level to the needs of your class
 
 ### Tests
 - After pushing, automated tests included in the exercise repo will run on the GitHub CI

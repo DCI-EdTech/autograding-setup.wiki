@@ -6,7 +6,7 @@ Assigning an exercise with autograding to students requires no additinal steps n
 ![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.jpg)
 - create a repo in the class organization
 
-![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.jpg)
+![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.png)
 
 ### 2. Make the new repo a template
 ![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.jpg)

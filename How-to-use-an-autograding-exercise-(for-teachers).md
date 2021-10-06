@@ -46,3 +46,7 @@ Overview of autograding results on the dashboard of the exercise
 - Points are visible
   - on the dashboard of the exercise on GitHub classroom
   - in the README of the students exercise repo
+
+## Improve performance
+To shorten the installation time of exercises on student machines, it is recommended to manually run:
+- `npm i -g eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-node eslint-plugin-promise husky jest  lint-staged`

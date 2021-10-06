@@ -2,16 +2,16 @@ Assigning an exercise with autograding to students requires no additinal steps n
 
 ### 1. Use Template
 - Use a template from the [DCI exercises collection](https://github.com/DigitalCareerInstitute/web-dev-v3-curriculum)
-![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.JPG)
+![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.png)
 - create a repo in the class organization
-![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.JPG)
+![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.png)
 
 ### 2. Make the new repo a template
-![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.JPG)
+![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.png)
 
 ### 3. Create GitHub Classroom exercise
 - In the [GitHub Classroom](https://classroom.github.com/) of your class create a new assignment
-![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.JPG)
+![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.png)
 - Title, Assignment type, repo visibility
 
 ### 4. Instruct students
@@ -19,10 +19,13 @@ Assigning an exercise with autograding to students requires no additinal steps n
 
 ## Tracking students progress
 Overview of autograding results on the dashboard of the exercise
-
+![Exercise dashboard](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-dashboard.png)
 
 ## Viewing test results
-
+- Open test result of a student
+![test button](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-test.png)
+- Navigate to test log
+![test log](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.png)
 
 ## What is checked?
 ### Linting

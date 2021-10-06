@@ -2,16 +2,16 @@ Assigning an exercise with autograding to students requires no additinal steps n
 
 ### 1. Use Template
 - Use a template from the [DCI exercises collection](https://github.com/DigitalCareerInstitute/web-dev-v3-curriculum)
-![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.png)
+![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.jpg)
 - create a repo in the class organization
-![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.png)
+![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.jpg)
 
 ### 2. Make the new repo a template
-![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.png)
+![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.jpg)
 
 ### 3. Create GitHub Classroom exercise
 - In the [GitHub Classroom](https://classroom.github.com/) of your class create a new assignment
-![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.png)
+![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.jpg)
 - Title, Assignment type, repo visibility
 
 ### 4. Instruct students
@@ -19,13 +19,13 @@ Assigning an exercise with autograding to students requires no additinal steps n
 
 ## Tracking students progress
 Overview of autograding results on the dashboard of the exercise
-![Exercise dashboard](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-dashboard.png)
+![Exercise dashboard](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-dashboard.jpg)
 
 ## Viewing test results
 - Open test result of a student
-![test button](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-test.png)
+![test button](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-test.jpg)
 - Navigate to test log
-![test log](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.png)
+![test log](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.jpg)
 
 ## What is checked?
 ### Linting

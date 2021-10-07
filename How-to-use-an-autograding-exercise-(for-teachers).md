@@ -48,5 +48,6 @@ Overview of autograding results on the dashboard of the exercise
   - in the README of the students exercise repo
 
 ## Improve performance
-To shorten the installation time of exercises on student machines, it is recommended to manually run:
-- `npm i -g eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-node eslint-plugin-promise husky jest  lint-staged`
+To shorten the installation time of exercises on student machines, most required packages are included in the setup script(install.sh) for DCI student laptops, so they should be present on student machines.
+
+- In case those packages are not preinstalled on a students machine, it's recommended to run `npm i -g eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-node eslint-plugin-promise husky jest  lint-staged`

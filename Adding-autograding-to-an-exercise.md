@@ -19,7 +19,7 @@ Notice that at this point the `--dev` option is used to help with the developmen
 It will install packages for testing so you can evaluate the tests that you create
 
 ### 4. Write tests
-- Create a '__tests__' folder
+- Create a `__tests__` folder
 - Create test files. Create one file per exercise task. Name the files following the pattern 'tasks.*.js' (eg. tasks.1.js)
 - Write tests for the tasks using jest and any additional packages needed
 

@@ -7,7 +7,7 @@
 ```
 {
   "scripts": {
-    "preinstall": "npx -y github:DCI-EdTech/autograding-setup --no --dev",
+    "preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no --dev",
     "test": "jest"
   }
 }
@@ -33,13 +33,13 @@ It will install packages for testing so you can evaluate the tests that you crea
 ### 7. Set linting stricness
 - To adjust the stricness level of linting to the level of the exercise add the `--lintingStringency` option. Options are 'low', 'medium' and 'high'. Default is 'high'. See [linting levels](https://github.com/DCI-EdTech/autograding-setup/blob/main/settings/linting-levels.js) for what rules are set for each level
 ```
-"preinstall": "npx -y github:DCI-EdTech/autograding-setup --no --lintingStringency=low"
+"preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no --lintingStringency=low"
 ```
 
 ### 8. Submitting
 - Remove the `--dev option` from the 'preinstall' script
 ```
-"preinstall": "npx -y github:DCI-EdTech/autograding-setup --no --lintingStringency=low"
+"preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no --lintingStringency=low"
 ```
 - make sure that no solution code is present
 - commit and push to 'autograding' branch

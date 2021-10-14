@@ -7,16 +7,16 @@
 ```
 {
   "scripts": {
-    "preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no --dev",
+    "preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no",
     "test": "jest"
   }
 }
 ```
-Notice that at this point the `--dev` option is used to help with the development process.
 
 ### 3. npm install
 - Run `npm install`
 It will install packages for testing so you can evaluate the tests that you create
+**DEV mode:** The script automatically detects when you are setting up the exercise (as opposed to a student running `npm install`) by checking what org the repo was cloned from. You can force **dev mode** by adding the `--dev` option to the npx script in `preinstall`.
 
 ### 4. Write tests
 - Create a `__tests__` folder
@@ -37,10 +37,6 @@ It will install packages for testing so you can evaluate the tests that you crea
 ```
 
 ### 8. Submitting
-- Remove the `--dev option` from the 'preinstall' script
-```
-"preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no --lintingStringency=low"
-```
 - make sure that no solution code is present
 - commit and push to 'autograding' branch
 - Create a pull request to main and assign Maxim Werkhowski(@galymax) as reviewer

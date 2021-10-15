@@ -2,6 +2,7 @@
 There can be multiple tests for a single task in the exercise.
 For example, the task in a UIB exercise
 > Create an orange header
+
 Would be evaluated in the tests:
 > - Does the header exist?
 > - Is the header on top?

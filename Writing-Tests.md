@@ -3,4 +3,5 @@
 - Points are assigned per passed test file. That means if you created
 
 > 4 test files for evaluating the tasks of the exercise
+>
 > = the student can achieve 25 points for passing all tests in one test file and 100 points for the 4 test files in total.

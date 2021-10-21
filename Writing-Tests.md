@@ -1,6 +1,6 @@
 ## How points are assigned
 - Fully solving the exercise always yields 100 points.
-- Points are assigned **per passed test file**. That means if you created
+- Points are assigned **per passed test file**. That means if you created:
 
 > 4 test files for evaluating the tasks of the exercise:
 >

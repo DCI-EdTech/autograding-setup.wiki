@@ -19,3 +19,6 @@
 
                      = 100 points total
 ```
+
+## Writing Tests
+- Write tests using [Jest](https://jestjs.io/)

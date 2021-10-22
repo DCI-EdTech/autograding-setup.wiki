@@ -7,6 +7,7 @@
 > = the student can achieve 25 points for passing all tests in one test file and 100 points for the 4 test files in total.
 
 - By implication this means that no points are assigned for a task if a single test of the relevant test file fails
+- The 100 total points are automatically divided equally between the test files
 
 ### Example test file structure
 ```

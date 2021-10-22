@@ -1,6 +1,7 @@
 Assigning an exercise with autograding to students requires no additinal steps nor a different setup.
 
 [Intro video](https://youtu.be/RACqJt5YJJQ)
+
 [![intro video](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/video.jpg)](https://youtu.be/RACqJt5YJJQ)
 
 ### 1. Use Template

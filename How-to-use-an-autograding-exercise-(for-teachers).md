@@ -1,4 +1,5 @@
 Assigning an exercise with autograding to students requires no additinal steps nor a different setup.
+> [Intro video](https://youtu.be/RACqJt5YJJQ)
 
 ### 1. Use Template
 - Use a template from the [DCI exercises collection](https://github.com/DigitalCareerInstitute/web-dev-v3-curriculum)

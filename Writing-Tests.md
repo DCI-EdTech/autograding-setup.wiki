@@ -23,3 +23,20 @@
 
 ## Writing Tests
 - Write tests using [Jest](https://jestjs.io/)
+
+# Instructions by module
+## UIB
+### Example
+> UIB-box-model-navigation-and-footer [tests](https://github.com/DigitalCareerInstitute/UIB-box-model-navigation-and-footer/tree/autograding/__tests__)
+
+## PB
+### Example
+> PB-console [tests](https://github.com/DigitalCareerInstitute/PB-console/tree/autograding/__tests__)
+
+## SPA
+### Example
+>
+
+## BE
+### Example
+>

@@ -44,3 +44,13 @@
 ## BE
 ### Example
 >
+
+## Controlling the CI
+- per default on the CI `npm install` will be executed to set up the project.
+### Additional commands
+- In case additional commands need to run during setup, these can be specified in the `package.json` under
+```
+"autograding": {
+  "setup": ""
+}
+```

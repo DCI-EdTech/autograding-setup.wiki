@@ -4,7 +4,9 @@
 
 > 4 test files for evaluating the tasks of the exercise:
 >
-> = the student can achieve 25 points for passing all tests in one test file and 100 points for the 4 test files in total.
+> = the student can achieve 25 points for passing all tests in one test file and
+>
+> = 100 points for the 4 test files in total.
 
 - By implication this means that no points are assigned for a task if a single test of the relevant test file fails
 - The 100 total points are automatically divided equally between the test files
@@ -22,7 +24,12 @@
 ```
 
 ## Writing Tests
+- Create one file per exercise task
+
+![test files](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/tasks.png)
+
 - Write tests using [Jest](https://jestjs.io/)
+- Add other packages to devDependencies as needed
 
 # Instructions by module
 ## UIB

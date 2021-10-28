@@ -63,3 +63,10 @@
   "setup": ""
 }
 ```
+### test options
+- To pass options to jest, they can be added in the `package.json` under
+```
+"autograding": {
+  "testOpts": ""
+}
+```

@@ -50,7 +50,9 @@
 
 ## BE
 ### Example
+> **BE-Express-Almost-Simple-Server** [tests](https://github.com/DigitalCareerInstitute/BE-Express-Almost-Simple-Server/tree/autograding/__tests__)
 >
+> Additional dependencies: supertest, express
 
 ## Controlling the CI
 - per default on the CI `npm install` will be executed to set up the project.

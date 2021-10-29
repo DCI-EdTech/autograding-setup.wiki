@@ -31,7 +31,7 @@
 - Write tests using [Jest](https://jestjs.io/)
 - Add other packages to devDependencies as needed
 
-## Adjusting assignment instructions (README.md)
+## Adjust assignment instructions (README.md)
 - Exercise instructions for students in the `README.md` need to make clear which conditions have to be met for the tests to pass.
 - Check if above is the case and if needed make the instructions more specific.
 ### Example

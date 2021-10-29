@@ -59,10 +59,14 @@ Problem: This can't be tested since we don't know the name of the variable that 
 > Additional dependencies: rewire
 
 ## SPA
+- `__tests__` folder needs to be in `src`
 ### Example
 >
 
 ## BE
+### Express
+- Run the server
+- test endpoints using supertest
 ### Example
 > **BE-Express-Almost-Simple-Server** [tests](https://github.com/DigitalCareerInstitute/BE-Express-Almost-Simple-Server/tree/autograding/__tests__)
 >

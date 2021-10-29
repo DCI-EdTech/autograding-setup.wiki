@@ -59,6 +59,7 @@ Problem: This can't be tested since we don't know the name of the variable that 
 > Additional dependencies: rewire
 
 ## SPA
+### React
 - `__tests__` folder needs to be in `src`
 ### Example
 >

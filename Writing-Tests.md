@@ -38,6 +38,7 @@
 **Original Readme:**
 
 > 1. Create a variable and assign your name
+
 Problem: This can't be tested since we don't know the name of the variable that the student will create
 
 **Adjusted Readme:**

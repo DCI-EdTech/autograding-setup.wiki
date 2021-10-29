@@ -31,6 +31,19 @@
 - Write tests using [Jest](https://jestjs.io/)
 - Add other packages to devDependencies as needed
 
+## Adjusting assignment instructions (README.md)
+- Exercise instructions for students in the `README.md` need to make clear which conditions have to be met for the tests to pass.
+- Check if above is the case and if needed make the instructions more specific.
+### Example
+**Original Readme:**
+
+> 1. Create a variable and assign your name
+Problem: This can't be tested since we don't know the name of the variable that the student will create
+
+**Adjusted Readme:**
+
+> 1. Create a variable named `fullName` and assign a string with your name.
+
 # Instructions by module
 ## UIB
 ### Example

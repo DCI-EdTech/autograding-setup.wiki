@@ -12,7 +12,7 @@ Would be evaluated in the tests:
 
 ### Where to see what the test expects
 - In the output of a local test run or
-- the output in the GitGub Action,
+- In the output of the GitGub Action,
 you will see the test definitions
 
 ![test expects](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-expect.jpg)

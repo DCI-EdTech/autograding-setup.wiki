@@ -19,7 +19,15 @@ Assigning an exercise with autograding to students requires no additinal steps n
 - In the [GitHub Classroom](https://classroom.github.com/) of your class create a new assignment
 
 ![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.jpg)
-- Title, Assignment type, repo visibility
+- Set a title
+
+![Set title](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-title.JPG)
+- Select the template repository you created in steps 1. and 2. by pasting the path of the repo
+
+![Set template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-template.JPG)
+- Don't set up any tests, the setup is already included in the template repository
+
+![No tests](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-grading.JPG)
 
 ### 4. Instruct students
 - Students need to run 'npm install' after cloning in order for autograding to work

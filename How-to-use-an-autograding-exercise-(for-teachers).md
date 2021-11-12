@@ -45,6 +45,8 @@ Overview of autograding results on the dashboard of the exercise
 
 ![test log](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.jpg)
 
+See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs)
+
 ## What is checked?
 ### Linting
 - When students commit, their code will be linted. When linting doesn't pass, the commit will be canceled.

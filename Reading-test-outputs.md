@@ -11,8 +11,12 @@ Would be evaluated in the tests:
 - All tests for a task need to pass for the solution to be accepted
 
 ### Where to see what the test expects
-- In the output of a local test run or
-- In the output of the GitGub Action,
+- In the output of the GitGub Action
+
+![GitGub Logs](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.jpg)
+
+- In the output of a local test run
+
 you will see the test definitions
 
 ![test expects](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-expect.jpg)

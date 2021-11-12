@@ -17,6 +17,9 @@ After pushing to GitHub, your solution will be checked there automatically. Afte
 
 ### Debugging
 When you don't receive all available points, there are two ways to find out, what part of your solution didn't satisfy the automatic check:
+
+See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs)
+
 - **run the tests locally**
   - Run `npm test` and check the output in the terminal
 - **check the output on your GitHub repo**

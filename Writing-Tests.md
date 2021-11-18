@@ -62,6 +62,7 @@ Problem: This can't be tested since we don't know the name of the variable that 
 ### React
 - `__tests__` folder needs to be in `src`
 - The Autograding script will detect react exercises (if created with create-react-app) and adjust the dependencies and settings
+- See the [Documentation on React Testing](https://create-react-app.dev/docs/running-tests/#testing-components)
 ### Example
 > **SPA-component-real-component** [tests](https://github.com/DigitalCareerInstitute/SPA-component-real-component/tree/autograding/src/__tests__)
 

@@ -7,6 +7,7 @@
 - If not present yet, open a new issue named 'Add autograding'
 - assign yourself
 - In the issue under 'Projects' select 'Autograding Tests'
+
 ![Project](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/GH-Project.png)
 
 ### 2. package.json

@@ -1,5 +1,13 @@
 ### 1. Branch
-- Create a branch called 'autograding'
+- Create two branches called 'autograding' and 'autograding-solution'
+- 'autograding' will later be merged into 'main'
+- 'autograding-solution' will be merged into 'solution'
+
+### 2. Tracking progress
+- If not present yet, open a new issue named 'Add autograding'
+- assign yourself
+- In the issue under 'Projects' select 'Autograding Tests'
+![Project](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/GH-Project.png)
 
 ### 2. package.json
 - In case it doesn't exist, create a package.json
@@ -25,7 +33,7 @@ It will install packages for testing so you can evaluate the tests that you crea
 - [Write tests](https://github.com/DCI-EdTech/autograding-setup/wiki/Writing-Tests) for the tasks using jest and any additional packages needed
 
 ### 5. Evaluate tests
-- Make sure all tests pass when running in the solution branch
+- Make sure all tests pass when running in the 'autograding-solution' branch
 
 ### 6. Adapt the README
 - Modify the exercise instructions for students to include the requirements for the tests to pass.
@@ -38,6 +46,8 @@ It will install packages for testing so you can evaluate the tests that you crea
 ```
 
 ### 8. Submitting
-- make sure that no solution code is present
+- make sure that no solution code is present in the 'autograding' branch
 - commit and push to 'autograding' branch
-- Create a pull request to main and assign Maxim Werkhowski(@galymax) as reviewer
+- Create a pull request from 'autograding' to main and assign Maxim Werkhowski(@galymax) as reviewer
+- Merge the changes you made into the 'autograding-solution' branch
+- Create a pull request from 'autograding-solution' to 'solution'

@@ -1,33 +1,9 @@
 ## How points are assigned
 - Fully solving the exercise always yields 100 points.
-- Points are assigned **per passed test file**. That means if you created:
-
-> 4 test files for evaluating the tasks of the exercise:
->
-> = the student can achieve 25 points for passing all tests in one test file and
->
-> = 100 points for the 4 test files in total.
-
-- By implication this means that no points are assigned for a task if a single test of the relevant test file fails
-- The 100 total points are automatically divided equally between the test files
-
-### Example test file structure
-```
-|
-|...__tests__
-|   |    tasks.1.js -> 25 points
-|   |    tasks.2.js -> 25 points
-|   |    tasks.3.js -> 25 points
-|   |    tasks.4.js -> 25 points
-
-                     = 100 points total
-```
+- Points are assigned per passed test.
+- Available points per task are calculated by dividing 100 by the total number of tests.
 
 ## Writing Tests
-- Create one file per exercise task
-
-![test files](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/tasks.png)
-
 - Write tests using [Jest](https://jestjs.io/)
 - Add other packages to devDependencies as needed
 

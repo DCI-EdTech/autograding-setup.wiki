@@ -35,7 +35,7 @@ It will install packages for testing so you can evaluate the tests that you crea
 
 ### 4. Write tests
 - Create a `__tests__` folder
-- Create test files. Create one file per exercise task. Name the files following the pattern 'tasks.*.js' (eg. tasks.1.js)
+- Create test files. Name the files following the pattern 'tasks.*.js' (eg. tasks.1.js)
 - [Write tests](https://github.com/DCI-EdTech/autograding-setup/wiki/Writing-Tests) for the tasks using jest and any additional packages needed
 
 ### 5. Evaluate tests

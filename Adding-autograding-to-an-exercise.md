@@ -1,5 +1,3 @@
-[Progress tracking](https://github.com/orgs/DigitalCareerInstitute/projects/4)
-
 ### 1. Branch
 - Create two branches called 'autograding' and 'autograding-solution'
 - 'autograding' will later be merged into 'main'
@@ -9,6 +7,7 @@
 - If not present yet, open a new issue named 'Add autograding'
 - assign yourself
 - In the issue under 'Projects' select 'Autograding Tests'
+[Progress tracking](https://github.com/orgs/DigitalCareerInstitute/projects/4)
 
 ![Project](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/GH-Project.png)
 

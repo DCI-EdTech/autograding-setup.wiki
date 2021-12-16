@@ -4,6 +4,7 @@
 - Available points per task are calculated `100 / [total number of tests]`.
 
 ## Writing Tests
+- Tests need to be written for required tasks only, not for bonus tasks. If you find a bonus task is needed to determine the students understanding of the topic, turn that task into a required one (remove the 'Bonus' designation from it)
 - Write tests using [Jest](https://jestjs.io/)
 - Add other packages to devDependencies as needed
 

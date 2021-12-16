@@ -1,4 +1,5 @@
-[Progress tracking](https://github.com/orgs/DigitalCareerInstitute/projects/4)
+## Progress tracking
+[Project board](https://github.com/orgs/DigitalCareerInstitute/projects/4)
 
 ### 1. Branch
 - Create two branches called 'autograding' and 'autograding-solution'

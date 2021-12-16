@@ -1,7 +1,7 @@
 ## How points are assigned
 - Fully solving the exercise always yields 100 points.
 - Points are assigned per passed test.
-- Available points per task are calculated `100 / total number of tests`.
+- Available points per task are calculated `100 / [total number of tests]`.
 
 ## Writing Tests
 - Write tests using [Jest](https://jestjs.io/)

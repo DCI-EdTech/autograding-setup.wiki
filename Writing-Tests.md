@@ -22,6 +22,18 @@ Problem: This can't be tested since we don't know the name of the variable that 
 
 > 1. Create a variable named `fullName` and assign a string with your name.
 
+# Jest
+## Structure of a test
+```
+describe([Task Title], () => {                  // 1. Test Suite
+  test([Description of expectation], () => {    // 2. Individual Test
+    expect()                                    // 3. Assertion
+  })
+})
+```
+* Any code that is not guaranteed to work every time needs to be inside the individual Test (2.) as otherwise students don't see the intended output. This needs to be done even if the same thing (e.g variable) is tested in multiple tests and it would be convenient to reuse it.
+* Individual tests should incrementally evaluate the expectation and can use multiple assertions (3.) to do so. This is to gauge students understanding of different aspects of a concept.
+
 # Instructions by module
 ## UIB
 ### Example

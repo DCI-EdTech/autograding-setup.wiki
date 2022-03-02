@@ -30,7 +30,7 @@ Assigning an exercise with autograding to students requires no additinal steps n
 ![No tests](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-grading.JPG)
 
 ### 4. Instruct students
-- Students need to run 'npm install' after cloning in order for autograding to work
+- Students may run tests locally
 
 ## Tracking students progress
 Overview of autograding results on the dashboard of the exercise

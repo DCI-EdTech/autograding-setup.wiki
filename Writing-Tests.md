@@ -41,6 +41,13 @@ describe([Task Title], () => {                  // 1. Test Suite
 >
 > Additional dependecies: jest-puppeteer, puppeteer
 
+When using **puppeteer** add the following to `package.json`:
+```
+"autograding": {
+  "setup": "cd ./node_modules/puppeteer && npm run install"
+}
+```
+
 ## PB
 ### Example
 > **PB-console** [tests](https://github.com/DigitalCareerInstitute/PB-console/tree/autograding/__tests__)

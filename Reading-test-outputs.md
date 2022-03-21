@@ -13,7 +13,7 @@ Would be evaluated in the tests:
 ### Where to see what the test expects
 - In the output of the GitGub Action
 
-![GitGub Logs](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.jpg)
+![GitGub Logs](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log.jpg)
 
 - In the output of a local test run
 

@@ -56,4 +56,4 @@ Assigning an exercise with autograding to students requires no additinal steps n
 - By Clicking on 'Autograding' Exact details of the What passed/failed the check can be seen(as seen on the image below)
 - (If Needed) Autograding Script can be Re-run by clicking on 'Re-run jobs' button
 - See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs) for more details!
-![test log](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log2.jpg)
+![test log](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log2.jpeg)

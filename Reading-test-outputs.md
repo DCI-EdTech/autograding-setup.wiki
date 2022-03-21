@@ -19,4 +19,4 @@ Would be evaluated in the tests:
 
 you will see the test definitions
 
-![test expects](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-expect.jpg)
+![test expects](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log2.jpeg)

@@ -53,7 +53,7 @@ It will install packages for testing so you can evaluate the tests that you crea
 
 ## Setting Linting Strictness
 
-- To adjust the stricness level of linting to the level of the exercise add the `--lintingStringency` option. Options are 'low', 'medium' and 'high'. Default is 'high'. See [linting levels](https://github.com/DCI-EdTech/autograding-setup/blob/main/settings/linting-levels.js) for what rules are set for each level
+- To adjust the stricness level of linting to the level of the exercise add the `--lintingStringency` option. <br> Options are 'low', 'medium' and 'high'. Default is 'high'. See [linting levels](https://github.com/DCI-EdTech/autograding-setup/blob/main/settings/linting-levels.js) for what rules are set for each level
 ```
 "preinstall": "npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no --lintingStringency=low"
 ```

@@ -1,13 +1,31 @@
-Assigning an exercise with autograding to students requires no additinal steps nor a different setup.
+[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI-watermark.png]]
 
-> [Intro video](https://youtu.be/RACqJt5YJJQ)
->
+1. <a href="#what">What Is The Autograding For?</a>
+1. <a href="#how">How To Use An Autograding Exercise(For Teachers)</a>
+1. <a href="#howT">How Are The Tests Triggered</a>
+1. <a href="#track">Tracking Student&#8217;s Progress</a>
+1. <a href="#viewing">Viewing Test Results</a>
+
+<a name="what" />
+
+## What Is Autograding For?
+
+Autograding is setup to help teacher&#8217;s automatically check a student&#8217;s work for an assignment on GitHub Classroom.<br>
+We have configured tests for each exercise repository from DCI&#8217;s exercise pool, and the tests run immediately every time a student pushes to an assignment repository on GitHub The student can view the test results, make changes, and push to see new results.
+
+<a name="howT" />
+
+## How To Use Autograding?
+
 > [![intro video](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/video.jpg)](https://youtu.be/RACqJt5YJJQ)
+
+- Assigning an exercise with autograding to students requires no additinal steps nor a different setup.
 
 ### 1. Use Template
 - Use a template from the [DCI exercises collection](https://github.com/DigitalCareerInstitute/web-dev-v3-curriculum)
 
 ![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/template.jpg)
+
 
 ### 2. create a new Repository in the class organization
 - Set the repository name
@@ -33,20 +51,28 @@ Assigning an exercise with autograding to students requires no additinal steps n
 
 ![No tests](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-grading.JPG)
 
+<a name="howT" />
+
+## How Are The Tests Triggered?
+
+After pushing, automated tests included in the exercise repo will run on the GitHub CI
+For each passed test file, points are given to the student.
+Points are visible
+on the dashboard of the exercise on GitHub classroom
+in the README of the students exercise repo.
+
+<a name="what" />
 
 ## Tracking students progress
-- Overview of autograding results on the dashboard of the exercise
+- An Overview of the Autograding results can be found on the dashboard of the exercise on GitHub&#8217;s classroom
 - Click on the 'View test' button for further details to examine where the student might have made mistakes
 
 ![Exercise dashboard](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-dashboard.jpg) 
-### How the test is Triggered
-- After pushing, automated tests included in the exercise repo will run on the GitHub CI
-- For each passed test file, points are given to the student.
-- Points are visible
-  - on the dashboard of the exercise on GitHub classroom
-  - in the README of the students exercise repo.
-  
-## Viewing test results
+
+<a name="viewing" />
+
+## Viewing Test Results
+
 - The README file contains an Overview of the autograding results
 
 ![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-readme.jpg)

@@ -1,4 +1,4 @@
-[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI-watermark.png]]
+[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI_Logo.png]]
 
 1. <a href="#setup">Setup (Setting Up The Exercise)</a>
 1. <a href="#check">Automatic Checking</a>

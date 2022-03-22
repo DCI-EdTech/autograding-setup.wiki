@@ -1,4 +1,4 @@
-[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI-watermark.png]]
+[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI-Logo.png]]
 
 1. <a href="#branch">Branching || Creating a Branche&#8217;s</a>
 1. <a href="#track">Tracking Exercise Pool</a>

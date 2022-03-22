@@ -13,7 +13,7 @@
 Autograding is setup to help teacher&#8217;s automatically check a student&#8217;s work for an assignment on GitHub Classroom.<br>
 We have configured tests for each exercise repository from DCI&#8217;s exercise pool, and the tests run immediately every time a student pushes to an assignment repository on GitHub The student can view the test results, make changes, and push to see new results.
 
-<a name="howT" />
+<a name="how" />
 
 ## How To Use Autograding?
 

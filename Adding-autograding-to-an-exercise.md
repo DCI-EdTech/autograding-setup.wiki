@@ -1,6 +1,6 @@
 [[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI_Logo.png]]
 
-1. <a href="#branch">Branching out || Creating Branche&#8217;s</a>
+1. <a href="#branch">Branching out || Creating a Branche</a>
 1. <a href="#track">Tracking Exercise Pool</a>
 1. <a href="#howT">Dependencies & Script&#8217;s</a>
 1. <a href="#linting">Linting</a>
@@ -9,7 +9,7 @@
 
 <a name="branch" />
 
-## Branching || Creating a Branche&#8217;s
+## Creating Branche&#8217;s
 
 - Create two branches called 'autograding' and 'autograding-solution'
 - 'autograding' will later be merged into 'main/master'

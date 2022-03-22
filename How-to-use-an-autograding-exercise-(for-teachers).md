@@ -15,7 +15,7 @@ We have configured tests for each exercise repository from DCI&#8217;s exercise 
 
 <a name="how" />
 
-## How To Use Autograding?
+## How To Use An Autograding Exercise?
 
 > [![intro video](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/video.jpg)](https://youtu.be/RACqJt5YJJQ)
 
@@ -55,10 +55,9 @@ We have configured tests for each exercise repository from DCI&#8217;s exercise 
 
 ## How Are The Tests Triggered?
 
-After pushing, automated tests included in the exercise repo will run on the GitHub CI
+After pushing, automated tests included in the exercise repo will run on the GitHub CI.
 For each passed test file, points are given to the student.
-Points are visible
-on the dashboard of the exercise on GitHub classroom
+Points are visible on the dashboard of the exercise on GitHub classroom and
 in the README of the students exercise repo.
 
 <a name="what" />

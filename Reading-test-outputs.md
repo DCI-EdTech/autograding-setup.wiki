@@ -25,10 +25,10 @@ Would be evaluated in the tests:
 
 #### In the README.md file after Pushing a New Commit
 
-![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-readme.jpg)
+![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-readme.jpg)
 
 #### In the output of a local test run
 
 you will see the test definitions
 
-![test expects](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log2.jpeg)
+![test expects](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log2.jpeg)

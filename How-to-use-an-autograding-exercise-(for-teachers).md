@@ -24,32 +24,32 @@ We have configured tests for each exercise repository from DCI&#8217;s exercise 
 ### 1. Use Template
 - Use a template from the [DCI exercises collection](https://github.com/DigitalCareerInstitute/web-dev-v3-curriculum)
 
-![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/template.jpg)
+![Use template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/template.jpg)
 
 
 ### 2. create a new Repository in the class organization
 - Set the repository name
-![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/org-repo.png)
+![Class organization repo](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/org-repo.png)
 
 ### 3. Make the new repo a template
 - Navigate to settings and mark the new repository as a template
-![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/class-template.jpg)
+![Class repo template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/class-template.jpg)
 
 ### 4. Create GitHub Classroom exercise
 - In the [GitHub Classroom](https://classroom.github.com/) of your class create a new assignment
 
-![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment.jpg)
+![Create new exercise](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment.jpg)
 - Set a title for the assignment
 
-![Set title](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-title.JPG)
+![Set title](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-title.JPG)
 - Select the template repository you created in step 1 and 2. by pasting the path of the repository
 
-![Set template](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-template.JPG)
+![Set template](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-template.JPG)
 - Don't set up any tests, the setup is already included in the template repository 
 - Enable github's classroom feedback for Pull requests
 - Click 'Create assignment' to finish the setup
 
-![No tests](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-grading.JPG)
+![No tests](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-grading.JPG)
 
 <a name="howT" />
 
@@ -66,7 +66,7 @@ in the README of the students exercise repo.
 - An Overview of the Autograding results can be found on the dashboard of the exercise on GitHub&#8217;s classroom
 - Click on the 'View test' button for further details to examine where the student might have made mistakes
 
-![Exercise dashboard](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-dashboard.jpg) 
+![Exercise dashboard](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-dashboard.jpg) 
 
 <a name="viewing" />
 
@@ -74,11 +74,11 @@ in the README of the students exercise repo.
 
 - The README file contains an Overview of the autograding results
 
-![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-readme.jpg)
+![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-readme.jpg)
 - Further details on the test results can be found by clicking on 'Results Details' in the README file or by Navigating to the 'Actions tab'
-![test button](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log.jpg)
+![test button](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log.jpg)
 
 - By Clicking on 'Autograding' Exact details of the What passed/failed the check can be seen(as seen on the image below)
 - (If Needed) Autograding Script can be Re-run by clicking on 'Re-run jobs' button
 - See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs) for more details!
-![test log](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/test-log2.jpeg)
+![test log](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/test-log2.jpeg)

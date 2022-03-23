@@ -1,4 +1,4 @@
-[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI_Logo.png]]
+[[https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/DCI_Logo.png]]
 
 1. <a href="#what">What Is Autograding For?</a>
 1. <a href="#how">How To Use An Autograding Exercise(For Teachers)</a>

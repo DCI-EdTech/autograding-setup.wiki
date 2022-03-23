@@ -14,7 +14,7 @@ Automatic checking of your code happens when you push to GitHub.
 
 After pushing to GitHub, your solution will be checked there automatically. <br> After about one minute, on the GitHub page of your repo you will see how many tasks you solved.
 
-![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/assignment-readme.jpg)
+![View in the README file](https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/assignment-readme.jpg)
 
 <a name="debug" />
 

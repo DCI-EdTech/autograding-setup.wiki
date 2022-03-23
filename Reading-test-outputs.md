@@ -1,4 +1,4 @@
-[[https://github.com/DCI-EdTech/autograding-setup/raw/wiki-update/assets/DCI_Logo.png]]
+[[https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/DCI_Logo.png]]
 
 1. <a href="#what">What Does The Test Expect?</a>
 1. <a href="#expect">Where To See What The Test Expects</a>

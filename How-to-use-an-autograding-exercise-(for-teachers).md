@@ -60,7 +60,7 @@ For each passed test file, points are given to the student.
 Points are visible on the dashboard of the exercise on GitHub classroom and
 in the README of the students exercise repo.
 
-<a name="what" />
+<a name="track" />
 
 ## Tracking students progress
 - An Overview of the Autograding results can be found on the dashboard of the exercise on GitHub&#8217;s classroom

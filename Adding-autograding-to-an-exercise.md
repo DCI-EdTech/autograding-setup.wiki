@@ -1,6 +1,6 @@
 [[https://github.com/DCI-EdTech/autograding-setup/raw/main/assets/DCI_Logo.png]]
 
-1. <a href="#branch">Branching out || Creating a Branche</a>
+1. <a href="#branch">Branching out || Creating a Branch</a>
 1. <a href="#track">Tracking Exercise Pool</a>
 1. <a href="#howT">Dependencies & Script&#8217;s</a>
 1. <a href="#linting">Linting</a>

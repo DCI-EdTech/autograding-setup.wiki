@@ -45,7 +45,10 @@
 ```
 ### ii. npm install
 - Run `npm install`
-It will install packages for testing so you can evaluate the tests that you create
+> It will install packages for testing so you can evaluate the tests that you create
+>
+> After installation is complete, the `preinstall` script is removed from the package.json
+> - To run the preinstall script again, run `npm_config_yes=true npx github:DCI-EdTech/autograding-setup --no` followed by `npm install` in the terminal.
 
 **DEV mode:** The script automatically detects when you are setting up the exercise (as opposed to a student running `npm install`) by checking what org the repo was cloned from. You can force **dev mode** by adding the `--dev` option to the npx script in `preinstall`.
 

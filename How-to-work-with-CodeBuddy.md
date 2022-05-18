@@ -22,14 +22,13 @@ After pushing to GitHub, your solution will be checked there automatically. <br>
 
 When not all tasks are solved, there are two ways to find out, what part of your solution didn't satisfy the automatic check:
 
-See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs)
-
 - **check the Details on GitHub**
-  - Go to the GitHub page of your repo
-  - Go to 'Actions'
+  - Click on 'Results Details' on your repo page
   - Click on the name of your last commit
   - Click on 'Autograding'
   - Expand the item 'Run DCI-EdTech/autograding-action', it contains all logs from the automatic check.
 - **run the tests locally**
   - Run `npm install` if you haven't already
   - Run `npm test` and check the output in the terminal
+
+See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs)

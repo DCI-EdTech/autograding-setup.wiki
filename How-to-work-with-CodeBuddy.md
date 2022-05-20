@@ -31,4 +31,3 @@ When not all tasks are solved, there are two ways to find out, what part of your
   - Run `npm install` if you haven't already
   - Run `npm test` and check the output in the terminal
 
-See [reading test outputs](https://github.com/DCI-EdTech/autograding-setup/wiki/Reading-test-outputs)
